@@ -1,0 +1,21 @@
+<!-- Wrap the resource demo UI -->
+<section>
+  <!-- Two-way bind the input to the username signal; changing it will refetch -->
+  <label>Username: <input [(ngModel)]="username" /></label>
+
+  <!-- If it's loading, show a loading message -->
+  @if (user.isLoading()) {
+  <p class="muted">Loading…</p>
+  }
+  <!-- If there was an error, show the error message -->
+  @else if (user.error()) {
+  <p class="error">Error: {{ getErrorMessage(user.error()) }}</p>
+  }
+  <!-- If we have a value, show basic user info -->
+  @else {
+  <p>
+    <strong>{{ user.value()?.login }}</strong> - {{ user.value()?.name || 'No
+    name' }}
+  </p>
+  }
+</section>

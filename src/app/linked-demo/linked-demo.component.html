@@ -1,0 +1,10 @@
+<section>
+  <!-- Show the true stored value in cents -->
+  <p>Base (cents): {{ priceCents() }}</p>
+  <!-- Edit the dollars view; bind read to price() and write with setPrice($event) -->
+  <label>
+    Dollars: <input [ngModel]="price()" (ngModelChange)="setPrice($event)" />
+  </label>
+  <!-- Show the current dollars view from the linked signal -->
+  <p>Preview: ${{ price() }}</p>
+</section>

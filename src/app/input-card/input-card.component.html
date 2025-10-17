@@ -1,0 +1,10 @@
+<section class="card">
+  <!-- Read the title input signal and render its current value -->
+  <h3>{{ title() }}</h3>
+  <!-- Only show the subtitle paragraph if subtitle() is not empty -->
+  @if (subtitle()) {
+  <p class="muted">{{ subtitle() }}</p>
+  }
+  <!-- Slot any extra content the parent provides between the tags -->
+  <ng-content />
+</section>

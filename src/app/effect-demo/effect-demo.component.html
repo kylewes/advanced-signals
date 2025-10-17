@@ -1,0 +1,7 @@
+<section>
+  <!-- Show the current value by calling the signal like a function -->
+  <p>Value: <strong>{{ value() }}</strong></p>
+  <!-- Clicking this calls bump(), which increases value() by 1 -->
+  <button (click)="bump()">Bump</button>
+  <button (click)="reset()">Reset</button>
+</section>
